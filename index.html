@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="查阅光学产品加工路线、工段放行条件、检验方法和常用设备。">
+  <meta name="theme-color" content="#0d0718">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="光学加工">
+  <title>光学加工资料库</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data-routes.js" defer></script>
+  <script src="./data-stages.js" defer></script>
+  <script src="./data-reference.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <a class="brand" href="#main">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>光学加工资料库</span>
+      </a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="toc">
+        <span class="menu-icon" aria-hidden="true"></span>目录
+      </button>
+      <form class="search" role="search" aria-label="资料库搜索">
+        <div class="search-field">
+          <label class="sr-only" for="search-query">搜索产品、工段、符号、检测项目或设备</label>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="search-query" type="search" placeholder="搜索产品、工段、检测…" autocomplete="off" enterkeyhint="search">
+          <button type="button" class="search-clear" aria-label="清空关键词" hidden>×</button>
+        </div>
+        <div class="select-field">
+          <label class="sr-only" for="search-category">筛选内容分类</label>
+          <select id="search-category">
+            <option value="all">全部分类</option>
+            <option value="overview">总览</option>
+            <option value="routes">产品路线</option>
+            <option value="stages">工段详解</option>
+            <option value="principles">工艺原理</option>
+            <option value="symbols">符号说明</option>
+            <option value="inspections">检测项目</option>
+            <option value="equipment">设备与仪器</option>
+            <option value="issues">常见问题</option>
+            <option value="sources">资料来源</option>
+          </select>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="rail">
+      <nav id="toc" aria-label="页面目录">
+        <p class="toc-heading" aria-hidden="true">查阅目录</p>
+        <ul>
+          <li><a href="#overview">总览</a></li>
+          <li><a href="#routes">产品路线</a></li>
+          <li><a href="#stages">工段详解</a></li>
+          <li><a href="#principles">工艺原理</a></li>
+          <li><a href="#symbols">符号说明</a></li>
+          <li><a href="#inspections">检测项目</a></li>
+          <li><a href="#equipment">设备与仪器</a></li>
+          <li><a href="#issues">常见问题</a></li>
+          <li><a href="#sources">资料来源</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <div class="update-bar" hidden>
+        <p role="status">新版内容已就绪</p>
+        <button type="button" class="update-button">更新</button>
+      </div>
+      <div class="intro">
+        <h1>光学加工资料库</h1>
+        <p class="intro-copy">按产品查加工路线，按工段核对放行条件，再查看对应的检测方法。</p>
+        <div class="intro-links">
+          <a href="#routes">产品路线</a>
+          <a href="#stages">工段放行</a>
+          <a href="#inspections">检测方法</a>
+        </div>
+        <p class="offline-ready" hidden>已缓存，可离线查阅</p>
+      </div>
+
+      <noscript><p class="notice">请启用 JavaScript 以查看资料内容和使用搜索。</p></noscript>
+      <div id="data-error" class="notice" role="alert" hidden></div>
+
+      <div class="results-bar" hidden>
+        <p id="results-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <button type="button" class="reset-search">查看全部</button>
+      </div>
+      <div id="no-results" class="notice" hidden>没有匹配的资料。可缩短关键词或切换分类。</div>
+
+      <section id="overview" aria-labelledby="overview-heading">
+        <div class="section-header">
+          <h2 id="overview-heading">总览</h2>
+        </div>
+        <div class="overview-body prose" data-overview></div>
+      </section>
+
+      <section id="routes" aria-labelledby="routes-heading">
+        <div class="section-header">
+          <h2 id="routes-heading">产品路线</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <p class="section-intro" id="route-common-tail">四条路线在抛光后汇入<a href="#stage-ion">精修（离子束或磁流变）</a>，再经<a href="#stage-coating">镀膜</a>和<a href="#stage-pack">包装</a>。精修方式、镀膜要求和<a href="#stage-inspect">放行检验</a>按产品工艺确认。</p>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="stages" aria-labelledby="stages-heading">
+        <div class="section-header">
+          <h2 id="stages-heading">工段详解</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="principles" aria-labelledby="principles-heading">
+        <div class="section-header">
+          <h2 id="principles-heading">工艺原理</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="symbols" aria-labelledby="symbols-heading">
+        <div class="section-header">
+          <h2 id="symbols-heading">符号说明</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="inspections" aria-labelledby="inspections-heading">
+        <div class="section-header">
+          <h2 id="inspections-heading">检测项目</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="equipment" aria-labelledby="equipment-heading">
+        <div class="section-header">
+          <h2 id="equipment-heading">设备与仪器</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="issues" aria-labelledby="issues-heading">
+        <div class="section-header">
+          <h2 id="issues-heading">常见问题</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+
+      <section id="sources" aria-labelledby="sources-heading">
+        <div class="section-header">
+          <h2 id="sources-heading">资料来源</h2>
+          <span class="section-count" data-count></span>
+        </div>
+        <div class="entries" data-entries></div>
+      </section>
+    </main>
+  </div>
+  <dialog class="figure-viewer" aria-labelledby="figure-viewer-title">
+    <header class="viewer-header">
+      <h2 id="figure-viewer-title">图片预览</h2>
+      <form method="dialog"><button type="submit" autofocus>关闭</button></form>
+    </header>
+    <p class="viewer-hint">横向滑动可查看图示细节。</p>
+    <div class="viewer-image" role="region" aria-label="图片预览区域" tabindex="0"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">子孔径工具接触与轨迹重叠</title>
+  <desc id="desc">左侧剖视显示磨抛头及法向载荷，右侧俯视显示去除斑沿栅格轨迹重叠。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <path d="M317 27v236" class="divider"/>
+  <text x="38" y="47" class="label">接触剖面</text>
+  <path d="M50 167q108-58 236 0v52H50Z" class="part"/>
+  <path d="M132 143q34-6 62-2" class="teal thick"/>
+  <rect x="135" y="70" width="58" height="53" rx="12" fill="#dbe8fa" stroke="#2457b8" stroke-width="3"/>
+  <path d="M138 121q27-10 52 0l4 16q-27-3-63 4Z" class="pad"/>
+  <path d="M164 57v50" class="ink" marker-end="url(#i)"/>
+  <path d="M111 113H61" class="blue" marker-end="url(#a)"/>
+  <path d="M194 104h95" class="leader"/>
+  <text x="288" y="94" class="label" text-anchor="end">磨抛头</text>
+  <text x="57" y="246" class="copy">压力和相对速度随位置变化</text>
+  <text x="344" y="47" class="label">扫描俯视</text>
+  <circle cx="475" cy="147" r="83" class="part"/>
+  <path d="M417 104h114q15 0 15 15t-15 15H414q-15 0-15 15t15 15h117q15 0 15 15t-15 15H422" class="blue" marker-end="url(#a)"/>
+  <g fill="#63c8ba" fill-opacity=".45" stroke="#127b73" stroke-width="1.7"><circle cx="435" cy="134" r="17"/><circle cx="458" cy="134" r="17"/><circle cx="481" cy="134" r="17"/></g>
+  <path d="M479 118l39-30h56" class="leader"/>
+  <text x="586" y="85" class="label" text-anchor="end">去除斑</text>
+  <text x="475" y="251" class="copy" text-anchor="middle">驻留分布决定局部去除量</text>
+</svg>

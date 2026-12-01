@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">反射空气楔干涉条纹读图</title>
+  <desc id="desc">两个圆形有效口径内的反射空气楔条纹。左图是整体倾斜可产生的等间距直条纹。右图的条纹在中央局部弯曲，青色条纹与同一条纹的虚线直参考之间的距离表示偏移。</desc>
+  <defs>
+    <clipPath id="left-aperture"><circle cx="160" cy="144" r="91"/></clipPath>
+    <clipPath id="right-aperture"><circle cx="480" cy="144" r="91"/></clipPath>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .aperture{fill:#edf4ff}
+    .rim,.fringe,.selected,.guide{fill:none}
+    .rim{stroke:#2457b8;stroke-width:3}
+    .fringe{stroke:#2457b8;stroke-width:4}
+    .selected{stroke:#127b73;stroke-width:4}
+    .guide{stroke:#445d7d;stroke-width:2;stroke-dasharray:6 4}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+  <text x="320" y="33" class="label" text-anchor="middle">反射空气楔干涉条纹</text>
+  <path d="M320 55V284" stroke="#d1e0f4" stroke-width="2"/>
+
+  <circle cx="160" cy="144" r="91" class="aperture"/>
+  <g clip-path="url(#left-aperture)">
+    <path class="fringe" d="M62 72H258 M62 96H258 M62 120H258 M62 144H258 M62 168H258 M62 192H258 M62 216H258"/>
+  </g>
+  <circle cx="160" cy="144" r="91" class="rim"/>
+  <text x="160" y="263" class="label" text-anchor="middle">等间距直条纹</text>
+  <text x="160" y="287" class="copy" text-anchor="middle">整体倾斜可产生</text>
+
+  <circle cx="480" cy="144" r="91" class="aperture"/>
+  <g clip-path="url(#right-aperture)">
+    <path class="fringe" d="M382 72H578 M382 96H416C446 96 455 91 480 91S514 96 544 96H578 M382 120H414C445 120 455 108 480 108S515 120 546 120H578 M382 168H414C445 168 455 156 480 156S515 168 546 168H578 M382 192H416C446 192 455 187 480 187S514 192 544 192H578 M382 216H578"/>
+    <path class="guide" d="M414 144H546"/>
+    <path class="selected" d="M382 144H413C443 144 455 126 480 126S517 144 547 144H578"/>
+  </g>
+  <circle cx="480" cy="144" r="91" class="rim"/>
+  <text x="480" y="263" class="label" text-anchor="middle">条纹在中央弯曲</text>
+  <text x="480" y="287" class="copy" text-anchor="middle">虚线为同一条纹的直参考</text>
+</svg>

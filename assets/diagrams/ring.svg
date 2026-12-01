@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">环形工作盘的承载与相对运动</title>
+  <desc id="desc">俯视示例展示盘面、工件载具和修整环，两个圆弧箭头表示盘与载具各自的相对运动。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <circle cx="243" cy="149" r="117" fill="#e8f0fe" stroke="#2457b8" stroke-width="3"/>
+  <circle cx="243" cy="149" r="48" fill="#f8fbff" stroke="#93acd0" stroke-width="3"/>
+  <path d="M140 177a108 108 0 0 0 106 80" class="blue" marker-end="url(#a)"/>
+  <circle cx="296" cy="86" r="32" fill="#fff" stroke="#2457b8" stroke-width="4"/>
+  <circle cx="284" cy="80" r="8" class="pad"/><circle cx="307" cy="78" r="8" class="pad"/><circle cx="297" cy="100" r="8" class="pad"/>
+  <path d="M277 109a27 27 0 0 0 39 0" class="teal" marker-end="url(#t)"/>
+  <circle cx="166" cy="179" r="31" fill="none" stroke="#127b73" stroke-width="6"/>
+  <path d="M318 63l62-19h175 M341 190l45-31h174 M196 190l167 50h185" class="leader"/>
+  <text x="401" y="38" class="label">载具与工件</text>
+  <text x="406" y="151" class="label">环形工作盘</text>
+  <text x="398" y="264" class="label">修整环</text>
+  <text x="46" y="272" class="copy">俯视示例</text>
+</svg>

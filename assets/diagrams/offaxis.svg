@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">离轴抛物面聚焦</title>
+  <desc id="desc">沿母轴方向的平行光入射离轴镜段，反射至共用焦点。虚线显示母轴与母抛物面。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <path d="M70 182H567" class="guide"/>
+  <path d="M450 32Q543 156 482 280" class="guide"/>
+  <path d="M457 43Q484 80 496 117" class="teal thick"/>
+  <path d="M91 58H468 M91 80H480 M91 102H490" class="blue" marker-end="url(#a)"/>
+  <path d="M468 58 437 120 406 182 M480 80 443 131 406 182 M490 102 448 142 406 182" class="teal" marker-mid="url(#t)"/>
+  <circle cx="406" cy="182" r="6" fill="#127b73"/>
+  <path d="M492 88 536 72h84 M405 193l-21 24h-54 M497 236l31 16h31" class="leader"/>
+  <text x="91" y="40" class="label">入射平行光</text>
+  <text x="620" y="61" class="label" text-anchor="end">离轴镜段</text>
+  <text x="327" y="223" class="label" text-anchor="end">共同焦点</text>
+  <text x="552" y="279" class="label" text-anchor="end">母抛物面</text>
+  <text x="92" y="208" class="label">母轴</text>
+</svg>

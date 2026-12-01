@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">离子束修形与溅射去除</title>
+  <desc id="desc">真空腔内离子束照射工件局部，被溅射的材料离开表面，工件与束斑相对扫描。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <rect x="40" y="30" width="561" height="248" rx="20" fill="#f8fbff" stroke="#a8bde2" stroke-width="3"/>
+  <text x="59" y="65" class="label">真空腔</text>
+  <path d="M259 52h120l-20 51H279Z" fill="#dbe8fa" stroke="#2457b8" stroke-width="3"/>
+  <path d="M285 105h68l21 93H265Z" fill="#bddefc" fill-opacity=".8"/>
+  <path d="M294 107v73 M319 107v73 M343 107v73" class="blue" marker-end="url(#a)"/>
+  <path d="M155 203Q310 180 485 198l-1 30H156Z" class="part"/>
+  <path d="M273 194q43 -8 91-2" class="teal thick"/>
+  <path d="M282 187l-62-45 M351 185l62-49" class="teal" marker-end="url(#t)"/>
+  <path d="M224 251H443" class="guide" marker-end="url(#a)"/>
+  <text x="319" y="84" text-anchor="middle" class="label">离子源</text>
+  <text x="438" y="124" class="label">溅出粒子</text>
+  <text x="396" y="168" class="label">局部束斑</text>
+  <path d="M387 169l-27 21" class="leader"/>
+  <text x="124" y="260" class="label">相对扫描</text>
+</svg>

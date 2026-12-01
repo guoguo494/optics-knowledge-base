@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">轮式磁流变抛光</title>
+  <desc id="desc">抛光轮带动磁流变液通过磁场加劲区，工件与液带相接处形成去除斑。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <path d="M152 255a131 131 0 0 1 262 0Z" fill="#e5eefc" stroke="#2457b8" stroke-width="3"/>
+  <path d="M150 251a133 133 0 0 1 267 0" fill="none" stroke="#6dcdbe" stroke-width="12" stroke-linecap="round"/>
+  <path d="M234 130q50-17 101 0" class="teal thick"/>
+  <path d="M192 60q90 10 180 0v48q-92 38-180 0Z" class="part"/>
+  <path d="M257 126q26 5 51 0" stroke="#127b73" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M236 210q47-49 94 0 M252 211q30-28 60 0" class="guide"/>
+  <rect x="250" y="213" width="66" height="26" rx="6" fill="#214787"/>
+  <path d="M193 169a95 95 0 0 0-26 55" class="blue" marker-end="url(#a)"/>
+  <path d="M309 126l61 22h173 M398 193l30 26h123 M316 224h35v49h182" class="leader"/>
+  <path d="M207 134l-43-28h-68" class="leader"/>
+  <text x="383" y="81" class="label">工件</text>
+  <text x="548" y="143" class="label" text-anchor="end">局部去除斑</text>
+  <text x="548" y="211" class="label" text-anchor="end">磁流变液带</text>
+  <text x="533" y="266" class="label" text-anchor="end">磁场发生单元</text>
+  <text x="96" y="99" class="label">工作轮</text>
+</svg>

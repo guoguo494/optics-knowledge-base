@@ -1,0 +1,25 @@
+{
+  "name": "光学加工资料库",
+  "short_name": "光学加工",
+  "description": "图解光学制造原理、加工工段、质量检测与常用设备",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0718",
+  "theme_color": "#0d0718",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

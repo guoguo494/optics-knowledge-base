@@ -1,0 +1,40 @@
+# 光学加工资料库
+
+用于工程师、工艺员和质量人员长期查阅的静态网站。可按平面、球面、非球面数控和非球面快抛四条路线查工序，在 15 张工段卡中核对检验目的、测量基准和转序条件。检测区提供三道可展开的交接判断题。原理图和设备图片可点开放大。
+
+内容采用通用工艺解释。实际材料、工序组合、设备能力、加工参数、公差、检测频次与放行规则，需结合相应受控技术文件确认。
+
+## 本地打开
+
+保留目录结构，双击 `index.html` 即可查阅。浏览器离线缓存需要 HTTP(S) 服务环境。在已安装 Python 3 的电脑上，可在项目文件夹打开终端并运行以下命令。
+
+```powershell
+py -3 -m http.server 8000 --bind 127.0.0.1
+```
+
+如使用 `python` 启动 Python 3，可把 `py -3` 换成 `python`。随后打开 [本地预览](http://localhost:8000/)。iPhone 需访问手机可达的 HTTPS 地址以使用 Service Worker 离线缓存。
+
+## 部署
+
+将本文件夹内容完整上传至 HTTPS 静态站点，无需安装前端依赖或执行构建。网页、脚本、图标使用相对路径，可部署到站点子目录。
+
+使用 GitHub Pages 时，将文件放在仓库根目录。在 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，选择对应分支和 **/(root)**，保存后访问 Pages 提供的网址。选择发布方式时确认站点的实际访问范围。[GitHub 官方发布说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+## iPhone 添加到主屏幕
+
+1. 使用 Safari 打开部署后的 HTTPS 地址。
+2. 打开共享菜单，选择“添加到主屏幕”。部分布局需要先打开页面菜单。
+3. 若显示“作为网页 App 打开”开关，将其打开后点“添加”。
+4. 从主屏幕图标联网打开一次，等页面显示离线就绪后，再断网重新打开验证。
+
+[Apple 官方操作说明](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/27/ios/27)
+
+## 文件与更新
+
+- `index.html`、`style.css`、`script.js` 提供页面、交互和响应式布局。
+- `data-routes.js` 存放产品路线及分支，`data-stages.js` 存放总览和工段交接条件，`data-reference.js` 存放共用原理、检测方法、自测、设备、异常和来源。条目的固定 ID 支持直接跳转。
+- `manifest.json` 设置独立窗口和启动位置，`icons/` 内含 180、192、512 像素的 G 字母 PNG 图标。
+- `sw.js` 安装时缓存页面、资料、样式、脚本、图标及全部配图。目录与搜索可离线使用，外部资料需联网。浏览器清除数据或回收存储后，重新联网打开可恢复缓存。
+- 当前离线缓存版本为 `v6`。更新静态文件时同步调整 `sw.js` 的缓存版本和文件清单。新版下载完成后可点击页面的“更新”按钮。
+
+- `assets/diagrams/` 有 11 张示意图，`assets/equipment/` 有 10 张设备示例图。厂家型号和产品页列在各图下方。

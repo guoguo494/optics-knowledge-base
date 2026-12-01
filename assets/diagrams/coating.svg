@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">薄膜界面反射与透射</title>
+  <desc id="desc">斜入射光穿过高低折射率膜层。叠加不同界面反射的光，引起光谱设计所需的相长或相消干涉。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2457b8"/></marker>
+    <marker id="t" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#127b73"/></marker>
+    <marker id="i" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#172e54"/></marker>
+  </defs>
+  <style>
+    .label{font-size:22px;font-weight:700;fill:#172e54}
+    .copy{font-size:19px;fill:#375276}
+    .ink,.blue,.teal,.leader,.guide,.divider{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ink{stroke:#172e54;stroke-width:3}
+    .blue{stroke:#2457b8;stroke-width:3}
+    .teal{stroke:#127b73;stroke-width:3}
+    .thick{stroke-width:6}
+    .leader{stroke:#647c9b;stroke-width:1.7}
+    .guide{stroke:#8198b9;stroke-width:2;stroke-dasharray:7 6}
+    .divider{stroke:#acbfdc;stroke-width:2}
+    .part{fill:#edf4ff;stroke:#2457b8;stroke-width:3}
+    .pad{fill:#cfefe9;stroke:#127b73;stroke-width:2}
+  </style>
+  <rect width="640" height="300" fill="#f8fbff"/>
+
+  <rect x="62" y="123" width="516" height="26" fill="#c9dcfc"/>
+  <rect x="62" y="149" width="516" height="26" fill="#d0eee8"/>
+  <rect x="62" y="175" width="516" height="26" fill="#c9dcfc"/>
+  <rect x="62" y="201" width="516" height="26" fill="#d0eee8"/>
+  <rect x="62" y="227" width="516" height="52" fill="#e8eef7"/>
+  <path d="M62 123h516 M62 149h516 M62 175h516 M62 201h516 M62 227h516" class="divider"/>
+  <path d="M264 32 326 123" class="blue" marker-end="url(#a)"/>
+  <path d="M326 123 388 32 M342 149 358 123 420 32 M362 175 382 149 398 123 460 32" class="teal" marker-end="url(#t)"/>
+  <path d="M326 123 342 149 362 175 378 201 398 227 431 271" class="blue" marker-end="url(#a)"/>
+  <path d="M326 44V123" class="guide"/>
+  <text x="144" y="51" class="label">斜入射光</text>
+  <text x="477" y="61" class="label">反射分量</text>
+  <text x="92" y="144" class="label">高折射率层</text>
+  <text x="92" y="171" class="label">低折射率层</text>
+  <text x="92" y="261" class="label">基片</text>
+  <text x="470" y="256" class="label">透射光</text>
+</svg>
