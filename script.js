@@ -8,6 +8,7 @@
   const searchForm = document.querySelector(".search");
   const query = document.querySelector("#search-query");
   const category = document.querySelector("#search-category");
+  const categoryChips = [...document.querySelectorAll(".filter-chip")];
   const clearSearch = document.querySelector(".search-clear");
   const resetSearch = document.querySelector(".reset-search");
   const resultsBar = document.querySelector(".results-bar");
@@ -156,10 +157,17 @@
     window.requestAnimationFrame(updateNavigation);
   }
 
+  function syncCategoryChips() {
+    for (const chip of categoryChips) {
+      chip.setAttribute("aria-pressed", String(chip.dataset.category === category.value));
+    }
+  }
+
   function filterResults() {
     const keyword = normalize(query.value);
     const terms = keyword ? keyword.split(" ") : [];
     const selectedCategory = category.value;
+    syncCategoryChips();
     const wasFiltering = isFiltering;
     isFiltering = terms.length > 0 || selectedCategory !== "all";
     let total = 0;
@@ -240,6 +248,13 @@
   });
   query.addEventListener("compositionend", filterResults);
   category.addEventListener("change", filterResults);
+
+  for (const chip of categoryChips) {
+    chip.addEventListener("click", () => {
+      category.value = chip.dataset.category;
+      filterResults();
+    });
+  }
 
   clearSearch.addEventListener("click", () => {
     query.value = "";

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="查阅光学产品加工路线、工段放行条件、检验方法和常用设备。">
-  <meta name="theme-color" content="#0d0718">
+  <meta name="theme-color" content="#F7F8FC">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="光学加工">
@@ -36,22 +36,32 @@
           <input id="search-query" type="search" placeholder="搜索产品、工段、检测…" autocomplete="off" enterkeyhint="search">
           <button type="button" class="search-clear" aria-label="清空关键词" hidden>×</button>
         </div>
-        <div class="select-field">
-          <label class="sr-only" for="search-category">筛选内容分类</label>
-          <select id="search-category">
-            <option value="all">全部分类</option>
-            <option value="overview">总览</option>
-            <option value="routes">产品路线</option>
-            <option value="stages">工段详解</option>
-            <option value="principles">工艺原理</option>
-            <option value="symbols">符号说明</option>
-            <option value="inspections">检测项目</option>
-            <option value="equipment">设备与仪器</option>
-            <option value="issues">常见问题</option>
-            <option value="sources">资料来源</option>
-          </select>
-        </div>
       </form>
+      <div class="filter-chips" role="group" aria-label="内容分类筛选">
+          <button type="button" class="filter-chip" data-category="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter-chip" data-category="overview" aria-pressed="false">总览</button>
+          <button type="button" class="filter-chip" data-category="routes" aria-pressed="false">产品路线</button>
+          <button type="button" class="filter-chip" data-category="stages" aria-pressed="false">工段详解</button>
+          <button type="button" class="filter-chip" data-category="principles" aria-pressed="false">工艺原理</button>
+          <button type="button" class="filter-chip" data-category="symbols" aria-pressed="false">符号说明</button>
+          <button type="button" class="filter-chip" data-category="inspections" aria-pressed="false">检测项目</button>
+          <button type="button" class="filter-chip" data-category="equipment" aria-pressed="false">设备与仪器</button>
+          <button type="button" class="filter-chip" data-category="issues" aria-pressed="false">常见问题</button>
+          <button type="button" class="filter-chip" data-category="sources" aria-pressed="false">资料来源</button>
+        </div>
+        <!-- 供筛选逻辑读取当前分类；界面由上面的 chip 呈现 -->
+        <select id="search-category" hidden>
+          <option value="all">全部分类</option>
+          <option value="overview">总览</option>
+          <option value="routes">产品路线</option>
+          <option value="stages">工段详解</option>
+          <option value="principles">工艺原理</option>
+          <option value="symbols">符号说明</option>
+          <option value="inspections">检测项目</option>
+          <option value="equipment">设备与仪器</option>
+          <option value="issues">常见问题</option>
+          <option value="sources">资料来源</option>
+        </select>
     </div>
   </header>
 
