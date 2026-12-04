@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `process-knowledge:${scope.href}:`;
-const cacheName = `${cachePrefix}v10`;
+const cacheName = `${cachePrefix}v12`;
 const urls = [
   "index.html",
   "style.css",
@@ -24,7 +24,8 @@ const urls = [
   "assets/diagrams/offaxis.svg",
   "assets/diagrams/ring.svg",
   "assets/diagrams/robot.svg",
-  "assets/diagrams/spherical-lap.svg"
+  "assets/diagrams/spherical-lap.svg",
+  "assets/diagrams/window-handoff.svg"
 ].map((path) => new URL(path, scope).href);
 const indexUrl = urls[0];
 const assetUrls = new Set(urls);

@@ -63,7 +63,7 @@
         <h4>识别装夹变形与自重影响</h4>
         <p>颗粒、夹爪载荷或不当点支撑会直接压弯薄件或大口径件。若读数随重装、旋转或夹持力变化，先排查支撑重复性与粘接应力（上盘/下盘弹变），再判定真实加工误差。</p>
         <p><span class="origin confirm">需确认</span> 材质等级、基准标记位置、加工余量及测量支撑姿态。</p>
-        <p class="related-links"><a href="#stage-blocking">上盘与下盘</a> · <a href="#inspection-geometry">几何公差检测</a></p>
+        <p class="related-links"><a href="#stage-cnc-asphere">CNC 装夹与坐标核对</a> · <a href="#stage-classic-polish">古典抛光的上盘与下盘</a> · <a href="#inspection-geometry">几何公差检测</a></p>
       `),
       entry("principle-cnc", "CNC 光学铣磨与外形成型", "从理论轮廓求取刀路，控制损伤层和加工余量", "数控 光学磨削 金刚石 砂轮 对刀 刀补 找平 外径 倒角 SSD", `
         <h4>刀具中心轨迹与轮廓精度</h4>
@@ -260,9 +260,53 @@
       entry("inspection-geometry", "平面度、平行度、垂直度与圆柱度", "选择合适的几何基准、采点和评定算法", "形位 端面 外圆 三坐标 圆柱度仪 平台 千分表", `
         <dl>
           <dt>目的与设备</dt><dd>验证端面形状与基准方向关系，常用三坐标（CMM）建立基准并扫描，或用高精度圆柱度仪/平台比较测头。</dd>
-          <dt>几何基准</dt><dd>清洁基准面与支撑，控制夹紧力；薄件须规定支撑点位与自由态姿态。</dd>
+          <dt>平面度与平行度</dt><dd>平面度独立评定单个表面的形状。指定基准平面时，被测平面的平行度公差带由两片平行于该基准的平面限定。评定前按图样和检验计划建立基准，并记录支撑、夹紧与测区。</dd>
           <dt>记录</dt><dd>保存采样分布、拟合算法、基准顺序、程序版本与超差位置。</dd>
-        </dl>`),
+        </dl>
+        <p class="related-links"><a href="#inspection-window-handoff">双面窗口片交接案例</a> · <a href="#source-gps">几何公差标注与检测依据</a></p>`),
+      entry("inspection-window-handoff", "双面窗口片交接案例", "从环磨交接到终检，核对测点、测量基准和放行记录", "双面窗口片 平行平板 环磨 环抛 平面度 平行度 厚薄差 楔角 A面 B面 复测 假合格", `
+        <p><strong>现场问题</strong>　环抛后的两面平面度均合格，B 面相对 A 基准的平行度初测超差。先复现装夹与基准，再判断能否放行。</p>
+        <p class="notice">工件、图样、工艺卡编号、量值及判定规则均为教学示例。实际转序和终检使用对应的有效受控文件。</p>
+
+        <h4>读图并建立测量基准</h4>
+        <p>示例工件 W01-01，图样 W-01 Rev.02，外径 Ø50 mm。图样将 A 面指定为基准要素，要求 A、B 两面的平面度分别 ≤ 2.0 μm，B 面相对基准 A 的平行度 ≤ 3.0 μm。本例图样明确把两项几何评定限定在各面中心 Ø44 mm 的圆形区域。实际使用时，分别核对图样标注的几何测区和光学有效口径。</p>
+        <p>以 B 面朝上统一读图方位，用非光学边缘上的记号识别 +X。按检验计划清洁 A 面和支撑接触处，恢复规定支撑姿态并建立基准 A。换站或重新装夹时，复核面别、方向、支撑配置和程序版本。</p>
+        <figure class="technical-figure"><img src="./assets/diagrams/window-handoff.svg" alt="从 B 面观察双面窗口片，中心及 X、Y 正负方向各 20 毫米处为五个测厚点，剖面显示 A 面建立基准、B 面受检" loading="lazy" width="640" height="360"><figcaption>五点厚度用于比较加工前后的厚度分布。检验计划另行规定几何评定的采点、支撑和测量程序。</figcaption></figure>
+
+        <h4>环磨交给环抛的记录</h4>
+        <p>按示例环磨工艺卡 G-01 Rev.02，五点厚度均应在 5.030～5.060 mm，最大厚差 ≤ 0.006 mm，并按工艺卡核查细磨表面状态。按相同面别、方位及测力条件记录下表，接收方据此复核余量和厚薄分布。</p>
+        <p><strong>交接单 H-01</strong>　工件 W01-01，工艺卡 G-01 Rev.02，A 面向下，+X 记号朝记录图右方，支撑配置 S-01，测厚仪 T-01，零位复核通过。</p>
+        <table>
+          <caption>工件 W01-01 五点测厚记录（mm）</caption>
+          <thead><tr><th scope="col">点位</th><th scope="col">环磨交接</th><th scope="col">抛后复测</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">P0 中心</th><td>5.044</td><td>5.003</td></tr>
+            <tr><th scope="row">PX−</th><td>5.042</td><td>5.001</td></tr>
+            <tr><th scope="row">PX+</th><td>5.046</td><td>5.005</td></tr>
+            <tr><th scope="row">PY−</th><td>5.043</td><td>5.002</td></tr>
+            <tr><th scope="row">PY+</th><td>5.044</td><td>5.003</td></tr>
+          </tbody>
+        </table>
+        <p><strong>交接结论</strong>　环磨五点厚度均在本例的工序范围内，最大厚差为 0.004 mm，表面状态按工艺卡检查合格，交环抛。随件记录工件标识、工艺卡版次、面别与 +X 记号、支撑配置、量具编号及零位核查结果。</p>
+
+        <h4>环抛后复验与终检判断</h4>
+        <ol>
+          <li><strong>查首测记录。</strong>B 对 A 的平行度首测 4.7 μm，但记录缺少支撑配置。保留首测数据，暂停签核。核对 A、B 面与 +X 记号，清洁支撑和基准要素，依检验计划复装、复核参考件并重建基准 A。</li>
+          <li><strong>复测三个独立项目。</strong>用经确认具备所需测量能力的面测量系统，分别评定 A、B 面平面度。计算 B 对 A 的平行度时，在规定测区内用相对基准 A 的公差带评定 B。B 面单独去倾斜后的面形结果只用于相应的独立项目。</li>
+          <li><strong>比对异常位置。</strong>五点测厚仍显示 +X 比 −X 厚 0.004 mm，可用来找复查方向。平行度以含基准 A 的面测量报告判定。若图样另规定楔角或透射波前，分别按对应项目核对。</li>
+        </ol>
+        <p><strong>复测条件</strong>　图样 W-01 Rev.02，检验程序 GEO-W01 Rev.02，测量系统 M-01，支撑配置 S-02，A 基准已重建。保留同一 Ø44 mm 评价区的原始面数据与位置图。</p>
+        <table>
+          <caption>终检报告 GEO-01 摘录（μm）</caption>
+          <thead><tr><th scope="col">图样项目</th><th scope="col">限值</th><th scope="col">复测</th><th scope="col">结论</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">A 面平面度</th><td>2.0</td><td>1.2</td><td>合格</td></tr>
+            <tr><th scope="row">B 面平面度</th><td>2.0</td><td>1.5</td><td>合格</td></tr>
+            <tr><th scope="row">B 对 A 平行度</th><td>3.0</td><td>4.5</td><td>超差</td></tr>
+          </tbody>
+        </table>
+        <p>本例各项报告的扩展测量不确定度 U 均为 0.3 μm（覆盖因子 k = 2）。示例检验计划约定，实测值加 U 仍在上限内时判合格，实测值减 U 已超过上限时判超差，跨限时复核。A、B 平面度按此规则合格，B 对 A 平行度的 4.5 − 0.3 = 4.2 μm 仍高于 3.0 μm。<strong>该工件暂不放行。</strong>保存首测和复测原始数据、基准建立和支撑记录及异常方位，交工艺和质量人员评审返工余量及后续复验要求。</p>
+        <p class="related-links"><a href="#source-gps">平面度、平行度和基准的出处</a> · <a href="#inspection-dimensions">厚度测量</a> · <a href="#inspection-figure">面形与透射波前</a> · <a href="#inspection-release">放行记录</a></p>`),
       entry("inspection-edge", "倒角、外形、缺口与崩边", "确认功能区域边界及装配接口", "边缘 轮廓投影 影像仪 崩口 方位 机械接口 倒角", `
         <dl>
           <dt>目的与设备</dt><dd>核查外廓、保护倒角、定位缺口方位及边缘崩缺；常用影像仪、轮廓投影仪配合斜照照明观察。</dd>
@@ -380,7 +424,7 @@
           <dd>包括光学火漆/低熔点蜡粘接上盘、光胶盘、随形托具及经验证的真空夹具，用于保持姿态并控制夹持与脱盘回弹变形。</dd>
         </dl>
         <figure class="technical-figure"><img src="./assets/diagrams/blocking.svg" alt="光学元件火漆蜡粘接上盘与光胶上盘截面示意，以及下盘和定心磨边基准关系" loading="lazy" width="640" height="300"><figcaption>上盘通过均匀粘接层或分子力光胶固定工件，定心磨边则将外圆轴线与光轴对齐。</figcaption></figure>
-        <p class="related-links"><a href="#principle-cnc">CNC 光学铣磨原理</a> · <a href="#principle-ring">环磨与环抛原理</a> · <a href="#stage-blocking">上盘与下盘</a></p>
+        <p class="related-links"><a href="#stage-cnc-asphere">CNC 上盘与装夹</a> · <a href="#stage-ring-polish">环抛工装与交接</a> · <a href="#stage-classic-polish">古典抛光的上盘与下盘</a></p>
       `),
       entry("equipment-polishing", "机器人子孔径抛光与离子束设备", "柔性气囊/小磨头抛光和真空非接触修形", "Zeeko IRP scia Finish 1500 机械臂 气囊抛光 力传感器 离子源 IBF 真空腔", `
         <dl>
@@ -482,10 +526,16 @@
           <li><strong>GB/T 7242-2010</strong>《透镜中心偏差》：规定透镜偏心与中心偏差的定义及标注方法。</li>
         </ul>
         <p>以上现行国标可通过<a href="https://openstd.samr.gov.cn/" target="_blank" rel="noopener noreferrer">国家标准全文公开系统（SAMR）</a>检索查阅。</p>`),
-      entry("source-gps", "几何公差、尺寸与基准", "尺寸及几何标注标准与曲率测量说明", "GB/T 1182 GB/T 38762.1 ISO 1101 ISO 5459 ISO 14405-1 GPS 尺寸公差 形位", `
+      entry("source-gps", "几何公差、尺寸与基准", "对照标注、基准建立和检测验证的出处", "GB/T 1182 GB/T 40742.2 GB/T 38762.1 ISO 1101 ISO 5459 ISO 14405-1 GPS 尺寸公差 形位", `
+        <h4>双面窗口片案例用到的资料</h4>
+        <dl>
+          <dt>读图与区分公差</dt><dd><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01" target="_blank" rel="noopener noreferrer">GB/T 1182-2018 官方目录</a>用于查询国内几何公差标注的范围和版本。按 ISO 标注的图样可查 <a href="https://www.iso.org/standard/66777.html" target="_blank" rel="noopener noreferrer">ISO 1101:2017</a>，其中第 17.3 节对应平面度，第 17.10.7 节对应平面对基准平面的平行度。节号见 <a href="https://preview.sist.si/sist-preview/66777/accb9f85e8b64f108b5b205a0471539c/ISO-1101-2017.pdf#page=4" target="_blank" rel="noopener noreferrer">SIST 公开目录</a>。</dd>
+          <dt>建立基准</dt><dd><a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=F159DFC2A78A47EFE05397BE0A0AF334" target="_blank" rel="noopener noreferrer">GB/T 17851-2022</a> 和 <a href="https://www.iso.org/standard/87855.html" target="_blank" rel="noopener noreferrer">ISO 5459:2024</a>分别提供国内和国际的基准与基准体系参考。具体版本以图样引用为准，支撑配置与仪器程序按检验计划执行。</dd>
+          <dt>规划检测和复核</dt><dd><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=3E202F55F1EB840B88E2B765CA137E2A" target="_blank" rel="noopener noreferrer">GB/T 40742.2-2021 官方目录</a>覆盖形状、方向、位置、跳动及轮廓度特征的检测与验证。临界结果的合格或不合格判定可查 <a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=31282F9BD33688E01A8DFF87DF802900" target="_blank" rel="noopener noreferrer">GB/T 18779.1-2022</a>。案例中的限值、采点和放行规则取自示例图样和检验计划。</dd>
+        </dl>
+        <p class="related-links"><a href="#inspection-window-handoff">回到双面窗口片交接案例</a></p>
+        <h4>其他测量参考</h4>
         <ul>
-          <li>形状、方向、位置与跳动公差标注：<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01" target="_blank" rel="noopener noreferrer">GB/T 1182-2018</a> · <a href="https://www.iso.org/standard/66777.html" target="_blank" rel="noopener noreferrer">ISO 1101:2017</a></li>
-          <li>基准与基准体系：<a href="https://www.iso.org/standard/87855.html" target="_blank" rel="noopener noreferrer">ISO 5459:2024</a></li>
           <li>线性尺寸公差：<a href="https://std.samr.gov.cn/gb/search/gbDetailed?id=A47A713B766D14ABE05397BE0A0ABB25" target="_blank" rel="noopener noreferrer">GB/T 38762.1-2020</a>（修改采用 ISO 14405-1:2016；国际标准现已更新至 <a href="https://www.iso.org/search.html?q=ISO%2014405-1" target="_blank" rel="noopener noreferrer">ISO 14405-1:2025</a>）。</li>
           <li>球径仪由支承环与矢高求球面半径：<a href="https://www.trioptics.com/applications/alignment-and-testing-of-optical-components/radius-measurement" target="_blank" rel="noopener noreferrer">TRIOPTICS 测量原理</a></li>
         </ul>`),
