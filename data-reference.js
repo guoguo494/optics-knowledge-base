@@ -159,11 +159,11 @@
           <dt>λ 与光圈 N / ΔN</dt><dd>λ 为测试波长（行业常规默认 632.8 nm He-Ne 激光或 546.1 nm 绿光，以图样为准）。在 GB/T 2831 中，<em>N</em> 表示总光圈数，<em>ΔN</em> 表示局部光圈偏差（1 个牛顿环条纹间距对应 λ/2 表面高度差）。</dd>
         </dl>
         <p class="related-links"><a href="#source-china-optics">中国光学国标</a> · <a href="#source-optical-quality">国际面形标准</a></p>`),
-      entry("symbol-texture", "纹理、疵病与观察倍率", "Ra、Rq、Sa、Sq、Scratch–Dig 与 B/C 级", "粗糙度 光洁度 划伤 麻点 疵病 轮廓参数 面参数 目视 GB/T 1185", `
+      entry("symbol-texture", "纹理、疵病与观察倍率", "Ra、Rq、Sa、Sq、Scratch–Dig 与 B / 5 级", "粗糙度 光洁度 划伤 麻点 疵病 轮廓参数 面参数 目视 GB/T 1185 MIL-PRF-13830B ISO 10110-7", `
         <dl>
           <dt>Ra、Rq 与 Sa、Sq</dt><dd>Ra/Rq 为二维线轮廓算术平均/均方根偏差；Sa/Sq 为三维面形貌算术平均/均方根偏差。比较数据时须注明物镜倍率、视场大小与去形滤波带宽。</dd>
-          <dt>Scratch–Dig（美军标 MIL-PRF-13830B）</dt><dd>如 40-20、20-10，前两位表示等效亮度的参考划痕号（并非物理微米宽），后两位表示最大麻点直径（单位 0.01 mm，如 20 即 0.20 mm）。</dd>
-          <dt>麻点/划痕面积法（GB/T 1185 / ISO 10110-7）</dt><dd>以物理尺寸（毫米）与允许数量/累计规则评价（如 GB/T 1185 的 B 级、ISO 10110-7 的 5/N×A）。两种体系逻辑不同，不可简单一一换算。</dd>
+          <dt>Scratch–Dig（美军标 MIL-PRF-13830B）</dt><dd>如 40-20、20-10。前位数是等效亮度比对等级（非物理宽度），后位数是允许最大麻点直径的 100 倍（单位 0.01 mm，如 20 即 0.20 mm）。</dd>
+          <dt>面积与级数法（GB/T 1185 / ISO 10110-7）</dt><dd>GB/T 1185-2006 采用代号 <code>B</code>（个数×级数）；ISO 10110-7 采用代号 <code>5/ N×A</code>（按缺陷面积平方根 <em>A</em> = √Area 分级）。详见<a href="#inspection-cosmetics">光洁度评级与表面疵病</a>。</dd>
         </dl>`),
       entry("symbol-coating", "膜层、光学材料与激光指标", "Rp / Rs、T、LIDT、GDD、折射率与阿贝数", "光谱 反射率 透射率 偏振 p s J/cm² fs 阿贝数 波长", `
         <dl>
@@ -297,11 +297,57 @@
           <dt>记录规范</dt><dd>保存原始形貌图、物镜倍率/探针型号、采样间距、滤波截止波长及测点位置。</dd>
         </dl>
         <p class="related-links"><a href="#equipment-texture-look">纹理与外观设备</a></p>`),
-      entry("inspection-cosmetics", "光洁度、划伤麻点与膜面疵病", "固定照明条件并定位有效口径内外缺陷", "划伤 麻点 气泡 砂眼 崩边 scratch dig 强光灯 疵病", `
+      entry("inspection-cosmetics", "光洁度评级与表面疵病", "MIL-PRF-13830B、GB/T 1185 与 ISO 10110-7 评级体系对照及检验要点", "光洁度 表面疵病 划伤 麻点 气泡 砂眼 崩边 scratch dig 40-20 20-10 80-50 GB/T 1185 ISO 10110-7 MIL-PRF-13830B 暗场", `
+        <p>光学表面光洁度（表面疵病）评价擦痕、麻点、破边等局部可见缺陷对散射光、成像对比度和激光损伤阈值的影响。工程图纸常见三大标准体系，各自判定逻辑不同：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>标准体系</th>
+                <th>典型标注</th>
+                <th>划痕（擦痕）定义</th>
+                <th>麻点（点状缺陷）定义</th>
+                <th>评价与检验特点</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>MIL-PRF-13830B<br>（美军标 Scratch–Dig）</th>
+                <td><code>60-40</code>、<code>40-20</code>、<code>20-10</code></td>
+                <td>前位数（常见 80/60/40/20/10）：<strong>表观亮度等级</strong>（非物理微米宽度），在暗场下与标准限度样板目视比对亮度；数字越小越严格，且限制最大划痕总长（如 ≤ CA/4）。</td>
+                <td>后位数：允许最大麻点直径（<strong>单位 0.01 mm</strong>）。例如 <code>20</code> 表示最大直径 0.20 mm，<code>10</code> 表示 0.10 mm；极微细点（约 &lt; 2.5 μm）通常忽略。</td>
+                <td>行业通用度高、检验速度快，但划痕目视比对存在一定主观性。</td>
+              </tr>
+              <tr>
+                <th>ISO 10110-7:2017<br>（国际尺寸法）</th>
+                <td><code>5/ N × A</code><br>（如 <code>5/ 3×0.16</code>）</td>
+                <td colspan="2">原则上不区分划痕与麻点，统一按物理面积评价：<strong><em>A</em> = √缺陷面积（mm）</strong>（等效正方形边长），<em>N</em> 为允许数量；可另加 <code>C</code>（膜层）、<code>L</code>（长擦痕）、<code>E</code>（崩边）。</td>
+                <td>完全基于显微几何测量，客观可复现，但全口径定量检验耗时与成本较高。</td>
+              </tr>
+              <tr>
+                <th>GB/T 1185-2006<br>（中国国标）</th>
+                <td><code>B N × 级数</code><br>（如 <code>B 3×0.4</code>）</td>
+                <td>按划痕宽度及长宽比（长宽比 &gt; 160:1 计为长擦痕）与级数关联。</td>
+                <td>以缺陷面积平方根（或等效圆直径）划分级数，支持小疵病按等效面积向大级数折算，并限制密集度。</td>
+                <td>新版《光学制图》GB/T 13323-2009 逐步与 ISO 10110 体系衔接（代号 <code>5/</code>）。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h4>常见 Scratch–Dig 等级与典型应用参考（示例，不作判据）</h4>
+        <ul>
+          <li><strong>80-50：</strong>通用照明透镜、普通保护窗口、非成像聚光系统。</li>
+          <li><strong>60-40：</strong>商业标准级成像透镜、常规目视光学元件。</li>
+          <li><strong>40-20：</strong>精密成像镜头、机器视觉与显微光学系统。</li>
+          <li><strong>20-10 / 10-5：</strong>高功率激光元件、紫外光学、高精度干涉仪及激光谐振腔镜。</li>
+        </ul>
         <dl>
-          <dt>检测方法</dt><dd>在受控暗场与规定照度强光灯下，按指定观察角度与距离目视或显微检查，对照标准限度样板（MIL-PRF-13830B）或物理尺寸标尺（GB/T 1185 / ISO 10110-7）判定。</dd>
-          <dt>缺陷区分与记录</dt><dd>区分表面划伤/麻点、可清除颗粒、水痕与膜层针孔；记录所在面别、是否落入 CA 内、尺寸等级及分布照片。</dd>
-        </dl>`),
+          <dt>检验光照与避坑要点</dt>
+          <dd><strong>1. 受控暗场照明：</strong>应在暗背景和规定斜照光源（如标准暗场检验灯箱或恒照度强光手电）下，按约定角度与距离观察，区分可擦除颗粒/水痕与永久划伤/针孔。<br>
+          <strong>2. 严禁跨标准硬换算：</strong>MIL 划痕号反映视觉散射亮度，ISO/GB 级数反映几何尺寸，两者无法精确数学互换。<br>
+          <strong>3. 光洁度 ≠ 粗糙度：</strong>20-10 合格不代表微观粗糙度（Ra/Sq）或激光损伤阈值（LIDT）自动合格，高速激光件须单独规定粗糙度与 LIDT。</dd>
+        </dl>
+        <p class="related-links"><a href="#source-china-optics">GB/T 1185 国标</a> · <a href="#source-optical-quality">ISO 10110-7 与 MIL 标准</a> · <a href="#source-books-guides">权威文献指南</a></p>`),
       entry("inspection-cleanliness", "工序清洁与清洗后复验", "确认残液、颗粒、油膜与水痕", "MRF 磁流变残留 抛光液 洁净度 水印 磨粒 油斑 清洗", `
         <dl>
           <dt>目的与方法</dt><dd>识别残蜡、磁流变液、抛光粉与水痕，避免误测、擦拭划伤或镀膜脱膜。采用暗场斜照放大目视，必要时配合颗粒计数或接触角检测。</dd>
@@ -448,7 +494,16 @@
           <li>光学零件图样公差（ISO 10110 系列）：<a href="https://www.iso.org/standard/86355.html" target="_blank" rel="noopener noreferrer">ISO 10110-5:2026（面形偏差）</a> · <a href="https://www.iso.org/search.html?q=ISO%2010110-6" target="_blank" rel="noopener noreferrer">ISO 10110-6:2025（偏心与倾斜）</a> · <a href="https://www.iso.org/standard/65444.html" target="_blank" rel="noopener noreferrer">ISO 10110-7:2017（表面疵病）</a> · <a href="https://www.iso.org/search.html?q=ISO%2010110-8" target="_blank" rel="noopener noreferrer">ISO 10110-8:2019（表面纹理）</a></li>
           <li>光学面形干涉与全口径测量：<a href="https://www.iso.org/search.html?q=ISO%2014999-4" target="_blank" rel="noopener noreferrer">ISO 14999-4:2026</a></li>
           <li>激光诱导损伤阈值试验与美军标疵病：<a href="https://www.iso.org/search.html?q=ISO%2021254-1" target="_blank" rel="noopener noreferrer">ISO 21254-1:2025</a> · MIL-PRF-13830B（Scratch–Dig 现行有效）</li>
-          <li>延伸技术资料：<a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/all-about-aspheric-lenses/" target="_blank" rel="noopener noreferrer">非球面设计参数（Edmund Optics）</a> · <a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/optical-flats/" target="_blank" rel="noopener noreferrer">平晶条纹说明</a> · <a href="https://wp.optics.arizona.edu/jcwyant/wp-content/uploads/sites/13/2016/08/09-Aspheric-Testing.pptx.pdf" target="_blank" rel="noopener noreferrer">亚利桑那大学非球面测试讲义</a> · <a href="https://www.nist.gov/publications/power-spectral-densities-multiple-technique-study-different-si-wafer-surfaces" target="_blank" rel="noopener noreferrer">NIST 多方法 PSD 比较研究</a></li>
+          <li>延伸技术资料：<a href="https://wp.optics.arizona.edu/jcwyant/wp-content/uploads/sites/13/2016/08/09-Aspheric-Testing.pptx.pdf" target="_blank" rel="noopener noreferrer">亚利桑那大学非球面测试讲义</a> · <a href="https://www.nist.gov/publications/power-spectral-densities-multiple-technique-study-different-si-wafer-surfaces" target="_blank" rel="noopener noreferrer">NIST 多方法 PSD 比较研究</a></li>
+        </ul>`),
+      entry("source-books-guides", "参考文献与工艺指南", "经典光学冷加工与检测专著、厂商公差表及表面质量技术文档", "参考文献 专著 Malacara Karow Optical Shop Testing Fabrication Methods Edmund Optimax 公差表 光洁度", `
+        <ul>
+          <li><strong>光学检测经典专著：</strong>Daniel Malacara (Ed.), <em>Optical Shop Testing</em>（3rd Ed., Wiley）——系统覆盖平面/球面/非球面干涉测量、CGH 零位补偿、样板条纹判读与曲率半径测量。</li>
+          <li><strong>光学冷加工经典专著：</strong>Hank H. Karow, <em>Fabrication Methods for Precision Optics</em>（Wiley）——详述光学玻璃磨削、游离磨料研磨序列、沥青模古典抛光、定心磨边与装夹工装原理。</li>
+          <li><strong>表面质量与光洁度指南：</strong><a href="https://www.edmundoptics.com/knowledge-center/application-notes/lasers/understanding-surface-quality-specifications/" target="_blank" rel="noopener noreferrer">Understanding Surface Quality Specifications（Edmund Optics，MIL-PRF-13830B 与 ISO 10110-7 对比）</a></li>
+          <li><strong>光学零件公差与粗糙度指南：</strong><a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-optical-specifications/" target="_blank" rel="noopener noreferrer">Understanding Optical Specifications（Edmund Optics）</a> · <a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/understanding-surface-roughness/" target="_blank" rel="noopener noreferrer">Understanding Surface Roughness</a></li>
+          <li><strong>通用制造公差对照参考：</strong><a href="https://www.optimaxsi.com/optical-manufacturing-tolerance-chart/" target="_blank" rel="noopener noreferrer">Optimax Optical Manufacturing Tolerance Chart（商用/精密/高精度等级对照）</a></li>
+          <li><strong>非球面与平晶基础笔记：</strong><a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/all-about-aspheric-lenses/" target="_blank" rel="noopener noreferrer">All About Aspheric Lenses</a> · <a href="https://www.edmundoptics.com/knowledge-center/application-notes/optics/optical-flats/" target="_blank" rel="noopener noreferrer">Optical Flats（平晶条纹说明）</a></li>
         </ul>`)
     ]
   };
