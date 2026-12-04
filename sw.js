@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `process-knowledge:${scope.href}:`;
-const cacheName = `${cachePrefix}v8`;
+const cacheName = `${cachePrefix}v9`;
 const urls = [
   "index.html",
   "style.css",
@@ -12,27 +12,19 @@ const urls = [
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/apple-touch-icon.png",
+  "assets/diagrams/blocking.svg",
   "assets/diagrams/cnc.svg",
   "assets/diagrams/coating.svg",
   "assets/diagrams/datum.svg",
   "assets/diagrams/fringe-reading.svg",
   "assets/diagrams/ibf.svg",
+  "assets/diagrams/interferometer.svg",
   "assets/diagrams/metrology.svg",
   "assets/diagrams/mrf.svg",
   "assets/diagrams/offaxis.svg",
   "assets/diagrams/ring.svg",
   "assets/diagrams/robot.svg",
-  "assets/diagrams/spherical-lap.svg",
-  "assets/equipment/elma-elmasystem-neo.png",
-  "assets/equipment/keyence-vk-x3000.png",
-  "assets/equipment/mitutoyo-crysta-apex-v-544.png",
-  "assets/equipment/optipro-glassmaster-520.jpg",
-  "assets/equipment/optorun-otfc.png",
-  "assets/equipment/qed-q-flex-mrf-300.png",
-  "assets/equipment/sag-tek-rpc.webp",
-  "assets/equipment/satisloh-spm-200.png",
-  "assets/equipment/scia-finish-1500.jpg",
-  "assets/equipment/zygo-verifire-atz.jpg",
+  "assets/diagrams/spherical-lap.svg"
 ].map((path) => new URL(path, scope).href);
 const indexUrl = urls[0];
 const assetUrls = new Set(urls);
