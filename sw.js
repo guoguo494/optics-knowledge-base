@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `process-knowledge:${scope.href}:`;
-const cacheName = `${cachePrefix}v12`;
+const cacheName = `${cachePrefix}v15`;
 const urls = [
   "index.html",
   "style.css",
@@ -9,6 +9,7 @@ const urls = [
   "data-reference.js",
   "script.js",
   "manifest.json",
+  "icons/brand.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/apple-touch-icon.png",

@@ -161,19 +161,11 @@ button, summary { cursor: pointer; }
 }
 .brand:hover { color: var(--brand); }
 
-/* Logo：紫色渐变圆角方块 + 细投影 */
 .brand-mark {
-  display: grid;
-  place-items: center;
-  flex: 0 0 2.4rem;
+  display: block;
+  flex: none;
+  width: 2.4rem;
   height: 2.4rem;
-  border-radius: 0.7rem;
-  background: var(--brand-gradient);
-  box-shadow: 0 3px 8px rgba(108, 92, 231, 0.28);
-  color: #fff;
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1;
 }
 
 .menu-toggle { display: none; }
@@ -943,7 +935,7 @@ main > section { margin-top: 2.5rem; }
   }
 
   .brand { justify-self: start; font-size: 0.9375rem; }
-  .brand-mark { flex-basis: 2.1rem; height: 2.1rem; border-radius: 0.62rem; font-size: 1.2rem; }
+  .brand-mark { width: 2.1rem; height: 2.1rem; }
 
   /* 白底紫字圆角胶囊按钮 */
   .menu-toggle {
