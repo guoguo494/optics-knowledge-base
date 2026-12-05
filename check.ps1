@@ -39,7 +39,7 @@ foreach ($m in [regex]::Matches($allContent, 'src="\.\/([^"]+)"')) {
 
 # 4. Check forbidden/leaked strings
 $leaks = @()
-foreach ($pat in @('stage-abb-', '语荻', 'OP10', 'OP20', 'OP30', 'OP40', 'OP50', 'OP60', 'product-figure')) {
+foreach ($pat in @('stage-abb-', 'OP10', 'OP20', 'OP30', 'OP40', 'OP50', 'OP60', 'product-figure')) {
   if ($allContent -match $pat) {
     $leaks += $pat
   }

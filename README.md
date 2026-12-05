@@ -22,6 +22,10 @@ py -3 -m http.server 8000 --bind 127.0.0.1
 
 使用 GitHub Pages 时，将文件放在仓库根目录。在 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，选择对应分支和 **/(root)**，保存后访问 Pages 提供的网址。选择发布方式时确认站点的实际访问范围。[GitHub 官方发布说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
+### 线上地址与同步
+
+站点发布地址为 [https://guoguo494.github.io/optics-knowledge-base/](https://guoguo494.github.io/optics-knowledge-base/)，发布源为 `main` 分支的仓库根目录。本地修改提交并推送到 `origin/main` 后，GitHub Pages 会自动重新发布，通常几分钟内生效。更新静态文件时按下文同步调整 `sw.js` 的缓存版本和文件清单，推送前运行 `check.ps1` 自检。
+
 ## iPhone 添加到主屏幕
 
 1. 使用 Safari 打开部署后的 HTTPS 地址。
@@ -37,6 +41,6 @@ py -3 -m http.server 8000 --bind 127.0.0.1
 - `data-routes.js` 存放产品路线及分支，`data-stages.js` 存放总览和工段交接条件，`data-reference.js` 存放共用原理、检测方法、交接核对条目、设备、异常和来源。条目的固定 ID 支持直接跳转。
 - `icons/brand.svg` 是页头和浏览器图标使用的标识。180、192、512 像素的 PNG 图标用于手机主屏幕、已安装的网页应用及浏览器回退。网页应用的图标与启动位置由 `manifest.json` 设置。
 - `sw.js` 安装时缓存页面、资料、样式、脚本、图标及全部配图。目录与搜索可离线使用，外部资料需联网。浏览器清除数据或回收存储后，重新联网打开可恢复缓存。
-- 当前离线缓存版本为 `v15`。更新静态文件时同步调整 `sw.js` 的缓存版本和文件清单。新版下载完成后可点击页面的“更新”按钮。
-- `assets/diagrams/` 有 14 张原理、测量与设备结构 SVG 示意图；设备条目仅保留典型机型文字与厂商官网链接。
+- 当前离线缓存版本为 `v20`。更新静态文件时同步调整 `sw.js` 的缓存版本和文件清单。新版下载完成后可点击页面的“更新”按钮。
+- `assets/diagrams/` 存放原理、测量与设备示意图。磁流变条目包含共用核对流程、手动对刀与测头巡边设备的操作对照，以及手动对刀设备的六轴配置和 Z 向零点示意图，可从「精修」工段和「设备与仪器」查阅。
 - 可运行 `powershell -ExecutionPolicy Bypass -File .\check.ps1` 自检内部锚点、图片文件与 `sw.js` 缓存清单是否一致。

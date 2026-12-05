@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `process-knowledge:${scope.href}:`;
-const cacheName = `${cachePrefix}v15`;
+const cacheName = `${cachePrefix}v20`;
 const urls = [
   "index.html",
   "style.css",
@@ -22,6 +22,8 @@ const urls = [
   "assets/diagrams/interferometer.svg",
   "assets/diagrams/metrology.svg",
   "assets/diagrams/mrf.svg",
+  "assets/diagrams/mrf-motion.svg",
+  "assets/diagrams/mrf-z-reference.svg",
   "assets/diagrams/offaxis.svg",
   "assets/diagrams/ring.svg",
   "assets/diagrams/robot.svg",
