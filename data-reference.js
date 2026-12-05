@@ -439,7 +439,7 @@
         <p class="related-links"><a href="#mrf-operations">共用核对流程</a> · <a href="#mrf-device-comparison">不同设备操作对照</a> · <a href="#mrf-z-reference">标定加工 Z 向零点</a></p>
         <h4>设备构成与轴系</h4>
         <p>轮式磁流变设备由机床与工装、抛光轮与励磁单元、供液回收与冷却系统，以及工艺软件和数控系统组成。喷嘴供液，回收器收液，循环与温控维持磁流变缎带稳定。工艺软件用面形误差和实测去除函数计算驻留时间，数控系统执行加工轨迹。<a href="#principle-mrf">查看抛光原理图</a>。</p>
-        <p>通用数控铣床常见 X、Y、Z 三个直线轴。以下两种设备的操作示例均涉及 X、Y 位置、Z 高度和 C 轴角向定位，抛光程序运行中均保持设定后的 C 轴方位。在图示的手动对刀设备六轴配置中，A、B 轴用于调整抛光头姿态。总轴数和联动方式按本机规格与程序确认。</p>
+        <p>通用数控铣床常见 X、Y、Z 三个直线轴。以下两种设备的操作示例均涉及 X、Y 位置、Z 高度和 C 轴角向定位，抛光程序运行中均保持设定后的 C 轴方位。在图示的手动对刀设备六轴配置中，A、B 轴用于调整抛光头姿态，其回转中心相对基准存在偏置：LA1 为 A 旋转轴基准点到工具头底部的竖直距离，LA2 为 A 轴中心在水平方向相对基准的偏移，LB1 为 B 旋转轴基准点到抛光轮接触点的竖直距离，LB2 为 B 轴中心的水平偏移。这些参数决定工具头与抛光轮的实际空间位置，按本机标定值确认。总轴数和联动方式按本机规格与程序确认。</p>
 
         <h4 id="mrf-operations">共用核对流程</h4>
         <p><span class="origin confirm">需确认</span> 按当前设备的操作规程安排外循环、装夹和几何校验。装夹公差、运行参数、加工间隙及安全位置以受控工艺文件为准。</p>
@@ -473,7 +473,7 @@
             </tbody>
           </table>
         </div>
-        <figure class="technical-figure"><img src="./assets/diagrams/mrf-motion.svg" alt="手动对刀设备的六轴配置示例。等轴测图中的 X、Y 位于同一平面，Z 垂直于该平面。A、B 调整工具姿态，C 转动工件转台" loading="lazy" width="640" height="326"><figcaption>手动对刀设备的六轴配置示例。X、Y 位于同一平面，Z 与该平面垂直。坐标方向、安装位置和行程以本机资料为准。</figcaption></figure>
+        <figure class="technical-figure"><img src="./assets/diagrams/mrf-motion.svg" alt="手动对刀设备的六轴配置示例。等轴测图中的 X、Y 位于同一平面，Z 垂直于该平面。A、B 轴示意给出 LA1、LA2、LB1、LB2 四项偏置参数，C 转动工件转台" loading="lazy" width="640" height="326"><figcaption>手动对刀设备的六轴配置示例。X、Y 位于同一平面，Z 与该平面垂直。A、B 轴给出回转中心相对基准的偏置：LA1、LB1 为竖直距离，LA2、LB2 为水平偏移。坐标方向、安装位置、行程和偏置量以本机资料为准。</figcaption></figure>
 
         <h4 id="mrf-z-reference">手动对刀与标定加工 Z 向零点</h4>
         <figure class="technical-figure"><img src="./assets/diagrams/mrf-z-reference.svg" alt="左侧为手轮模式趋近 Z 轴，两条 A4 纸条上下叠放在抛光轮下缘与蓝色保护膜之间。右侧为记录磁流变缎带轻触保护膜时的 Z 值，计算并设置加工 Z 零点" loading="lazy" width="640" height="374"><figcaption>手动对刀时，两条 A4 纸条上下叠放在抛光轮下缘与蓝色保护膜之间。两条纸条均有明显且均匀的摩擦阻力、能抽动而不能自由推动时，记录对刀点的 Z 轴坐标。标定加工 Z 向零点时，待磁流变缎带恰好轻触保护膜，记录 Z 值，再计算、设置并复核加工零点。</figcaption></figure>
