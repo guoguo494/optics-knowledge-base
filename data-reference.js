@@ -473,7 +473,8 @@
             </tbody>
           </table>
         </div>
-        <figure class="technical-figure"><img src="./assets/diagrams/mrf-motion.svg" alt="手动对刀设备的六轴配置示例。等轴测图中的 X、Y 位于同一平面，Z 垂直于该平面。A、B 轴示意给出 LA1、LA2、LB1、LB2 四项偏置参数，C 转动工件转台" loading="lazy" width="640" height="326"><figcaption>手动对刀设备的六轴配置示例。X、Y 位于同一平面，Z 与该平面垂直。A、B 轴给出回转中心相对基准的偏置：LA1、LB1 为竖直距离，LA2、LB2 为水平偏移。坐标方向、安装位置、行程和偏置量以本机资料为准。</figcaption></figure>
+        <figure class="technical-figure"><img src="./assets/diagrams/mrf-motion.svg" alt="手动对刀设备的六轴配置示例。等轴测图中的 X、Y 位于同一平面，Z 垂直于该平面。A、B 调整工具姿态，C 转动工件转台" loading="lazy" width="640" height="326"><figcaption>手动对刀设备的六轴配置示例。X、Y 位于同一平面，Z 与该平面垂直。A、B 轴调整工具姿态，C 轴转动工件转台。坐标方向、安装位置和行程以本机资料为准。</figcaption></figure>
+        <figure class="technical-figure"><img src="./assets/diagrams/mrf-axes-offset.svg" alt="A、B 轴回转中心偏置参数示意。LA1 为 A 旋转轴基准点到工具头底部的竖直距离，LA2 为 A 轴中心相对基准的水平偏移；LB1 为 B 旋转轴基准点到抛光轮接触点的竖直距离，LB2 为 B 轴中心的水平偏移" loading="lazy" width="640" height="420"><figcaption>A、B 轴回转中心相对名义基准的偏置参数。LA1 为 A 旋转轴基准点到工具头底部的竖直距离，LA2 为 A 轴中心相对基准的水平偏移；LB1 为 B 旋转轴基准点到抛光轮接触点的竖直距离，LB2 为 B 轴中心的水平偏移。图中只标符号与定义，方向与数值按本机标定参数填写。</figcaption></figure>
 
         <h4 id="mrf-z-reference">手动对刀与标定加工 Z 向零点</h4>
         <figure class="technical-figure"><img src="./assets/diagrams/mrf-z-reference.svg" alt="左侧为手轮模式趋近 Z 轴，两条 A4 纸条上下叠放在抛光轮下缘与蓝色保护膜之间。右侧为记录磁流变缎带轻触保护膜时的 Z 值，计算并设置加工 Z 零点" loading="lazy" width="640" height="374"><figcaption>手动对刀时，两条 A4 纸条上下叠放在抛光轮下缘与蓝色保护膜之间。两条纸条均有明显且均匀的摩擦阻力、能抽动而不能自由推动时，记录对刀点的 Z 轴坐标。标定加工 Z 向零点时，待磁流变缎带恰好轻触保护膜，记录 Z 值，再计算、设置并复核加工零点。</figcaption></figure>

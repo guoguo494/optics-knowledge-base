@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+  <title id="title">A / B 轴回转中心偏置参数</title>
+  <desc id="desc">A、B 两组独立的回转中心偏置示意。每组以名义基准为参考：LA1 为 A 旋转轴基准点到工具头底部的竖直距离，LA2 为 A 轴中心相对基准的水平偏移；LB1 为 B 旋转轴基准点到抛光轮接触点的竖直距离，LB2 为 B 轴中心相对基准的水平偏移。图中只标符号与定义，不写数值，方向与数值按本机标定参数填写。</desc>
+  <defs>
+    <marker id="rotary-arrow" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#127b73"/>
+    </marker>
+    <marker id="dim-arrow" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#b05c8a"/>
+    </marker>
+  </defs>
+  <style>
+    .heading,.group{fill:#172e54;font-weight:700}
+    .heading{font-size:25px}
+    .group{font-size:22px}
+    .name{font-size:16px;fill:#375276}
+    .dim-label{font-size:19px;fill:#b05c8a;font-weight:700}
+    .foot{font-size:16px;fill:#647c9b}
+    .guide,.dim,.divider,.rotary,.tool-stroke{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .guide{stroke:#8aa2c2;stroke-width:1.6;stroke-dasharray:5 4}
+    .dim{stroke:#b05c8a;stroke-width:2.2;marker-start:url(#dim-arrow);marker-end:url(#dim-arrow)}
+    .divider{stroke:#d1e0f4;stroke-width:2}
+    .rotary{stroke:#127b73;stroke-width:3;marker-start:url(#rotary-arrow);marker-end:url(#rotary-arrow)}
+    .tool{fill:#edf4ff;stroke:#2457b8;stroke-width:2.6}
+    .tool-stroke{stroke:#2457b8;stroke-width:4}
+    .datum{fill:#f8fbff;stroke:#647c9b;stroke-width:2.6}
+    .center{fill:#127b73}
+    .point{fill:#2457b8}
+  </style>
+  <rect width="640" height="420" fill="#f8fbff"/>
+  <text x="320" y="38" class="heading" text-anchor="middle">A / B 轴回转中心偏置参数</text>
+  <path d="M25 205H615" class="divider"/>
+
+  <!-- ===== A 轴组 ===== -->
+  <g text-anchor="middle">
+    <text x="320" y="72" class="group">A 轴</text>
+
+    <circle cx="190" cy="112" r="8" class="datum"/>
+    <path d="M175 112h30 M190 97v30" stroke="#8aa2c2" stroke-width="1.6"/>
+    <text x="190" y="90" class="name">基准（名义）</text>
+
+    <circle cx="330" cy="112" r="8" class="center"/>
+    <path d="M314 112a16 16 0 0 0 32 0" class="rotary"/>
+    <text x="330" y="90" class="name">A 轴中心</text>
+
+    <path d="M190 112v22 M330 112v22" class="guide"/>
+    <path d="M190 134h140" class="dim"/>
+    <text x="260" y="129" class="dim-label">LA2</text>
+    <text x="260" y="153" class="name">水平偏移</text>
+
+    <path d="M330 120v40" class="tool-stroke"/>
+    <rect x="310" y="160" width="40" height="9" rx="2" class="tool"/>
+    <circle cx="330" cy="169" r="3.5" class="point"/>
+    <text x="362" y="173" class="name" text-anchor="start">工具头底部</text>
+
+    <path d="M190 112h-40 M330 169h-180" class="guide"/>
+    <path d="M150 112v57" class="dim"/>
+    <text x="140" y="140" class="dim-label" text-anchor="end">LA1</text>
+    <text x="140" y="160" class="name" text-anchor="end">竖直距离</text>
+  </g>
+
+  <!-- ===== B 轴组 ===== -->
+  <g text-anchor="middle">
+    <text x="320" y="232" class="group">B 轴</text>
+
+    <circle cx="190" cy="272" r="8" class="datum"/>
+    <path d="M175 272h30 M190 257v30" stroke="#8aa2c2" stroke-width="1.6"/>
+    <text x="190" y="250" class="name">基准（名义）</text>
+
+    <circle cx="330" cy="272" r="8" class="center"/>
+    <path d="M314 272a16 16 0 0 0 32 0" class="rotary"/>
+    <text x="330" y="250" class="name">B 轴中心</text>
+
+    <path d="M190 272v22 M330 272v22" class="guide"/>
+    <path d="M190 294h140" class="dim"/>
+    <text x="260" y="289" class="dim-label">LB2</text>
+    <text x="260" y="313" class="name">水平偏移</text>
+
+    <path d="M330 280v38" class="tool-stroke"/>
+    <circle cx="330" cy="331" r="17" class="tool"/>
+    <circle cx="330" cy="331" r="4" fill="#f8fbff" stroke="#2457b8" stroke-width="1.8"/>
+    <circle cx="330" cy="348" r="3.5" class="point"/>
+    <text x="360" y="352" class="name" text-anchor="start">抛光轮接触点</text>
+
+    <path d="M190 272h-40 M330 348h-180" class="guide"/>
+    <path d="M150 272v76" class="dim"/>
+    <text x="140" y="305" class="dim-label" text-anchor="end">LB1</text>
+    <text x="140" y="325" class="name" text-anchor="end">竖直距离</text>
+  </g>
+
+  <text x="320" y="400" class="foot" text-anchor="middle">方向与数值按本机标定参数填写</text>
+</svg>
