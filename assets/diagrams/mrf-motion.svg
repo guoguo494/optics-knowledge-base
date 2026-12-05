@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="326" viewBox="0 0 640 326" role="img" aria-labelledby="title desc" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
   <title id="title">手动对刀设备的六轴配置示例</title>
-  <desc id="desc">一种手动对刀设备的六轴配置示例。等轴测示意中，X、Y 直线轴沿基准平面的两个方向展开，Z 直线轴从同一原点垂直于平面。另两个示意分别显示调整工具姿态的 A、B 轴，以及用于找中心和周向对准的工件转台 C 轴。轴向与部件布置按设备定义确认。</desc>
+  <desc id="desc">一种手动对刀设备的六轴配置示例。等轴测示意中，X、Y 直线轴沿基准平面的两个方向展开，Z 直线轴从同一原点垂直于平面。A、B 为两级回转轴：A 轴沿 X 方向倾斜抛光头，B 轴沿 Y 方向改变朝向，各自用绕自身轴线的椭圆箭头表示；C 轴为找中心和周向对准的工件转台。轴向与部件布置按设备定义确认。</desc>
   <defs>
     <marker id="rotary-arrow" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0 0 9 4.5 0 9Z" fill="#127b73"/>
@@ -42,19 +42,34 @@
 
   <g text-anchor="middle">
     <text x="320" y="79" class="label">A / B 轴</text>
-    <g transform="rotate(-24 320 154)">
-      <rect x="311" y="120" width="18" height="26" rx="3" class="part"/>
-      <path d="M279 151v12c0 8 18 14 41 14s41-6 41-14v-12Z" class="part"/>
-      <ellipse cx="320" cy="151" rx="41" ry="14" class="part"/>
+    <!-- 两级姿态支承：下层 A 轴沿 X 向，上层 B 轴沿 Y 向 -->
+    <rect x="308" y="218" width="24" height="8" rx="2" class="part"/>
+    <path d="M320 218V199" stroke="#2457b8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M300 191 355 220" stroke="#2457b8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M365 143 275 189" stroke="#2457b8" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="320" cy="199" r="5" fill="#2457b8"/>
+    <circle cx="320" cy="165" r="5" fill="#2457b8"/>
+    <!-- 抛光头：由 B 级支杆带起，两级回转后形成最终姿态 -->
+    <path d="M320 165V137" stroke="#2457b8" stroke-width="5" stroke-linecap="round"/>
+    <g transform="rotate(-18 320 130)">
+      <ellipse cx="320" cy="130" rx="32" ry="11" class="part"/>
+      <ellipse cx="320" cy="130" rx="9" ry="4" fill="#f8fbff" stroke="#2457b8" stroke-width="2"/>
+      <path d="M320 119v-9" stroke="#2457b8" stroke-width="4"/>
     </g>
-    <g class="rotary">
-      <path d="M254 145a55 55 0 0 1 56-44"/>
-      <path d="M330 202a55 55 0 0 0 55-44"/>
+    <!-- A 轴：绕沿 X 向的轴线回转（透视椭圆 + 半弧箭头） -->
+    <g transform="rotate(25 320 199)">
+      <ellipse cx="320" cy="199" rx="11" ry="32" fill="none" stroke="#79c9bd" stroke-width="2.4"/>
+      <path d="M309 199a11 32 0 0 0 22 0" class="rotary"/>
     </g>
-    <text x="253" y="117" class="axis rotary-label">A</text>
-    <text x="384" y="196" class="axis rotary-label">B</text>
+    <!-- B 轴：绕沿 Y 向的轴线回转（透视椭圆 + 半弧箭头） -->
+    <g transform="rotate(-25 320 165)">
+      <ellipse cx="320" cy="165" rx="11" ry="28" fill="none" stroke="#79c9bd" stroke-width="2.4"/>
+      <path d="M309 165a11 28 0 0 1 22 0" class="rotary"/>
+    </g>
+    <text x="374" y="216" class="axis rotary-label">A</text>
+    <text x="266" y="146" class="axis rotary-label">B</text>
     <text x="320" y="239" class="label">调整工具姿态</text>
-    <text x="320" y="264" class="copy">改变工作轮朝向</text>
+    <text x="320" y="264" class="copy">调整倾角与朝向</text>
   </g>
 
   <g text-anchor="middle">

@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `process-knowledge:${scope.href}:`;
-const cacheName = `${cachePrefix}v20`;
+const cacheName = `${cachePrefix}v21`;
 const urls = [
   "index.html",
   "style.css",
